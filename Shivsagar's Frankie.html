@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivsagar's Frankie - Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            text-align: center;
+            background-color: #d32f2f;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .category {
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .category-header {
+            background-color: #424242;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .item-name {
+            font-weight: 500;
+        }
+        .item-price {
+            color: #d32f2f;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .cart-section {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .search-box {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Shivsagar's Frankie</h1>
+        <p>Delicious Frankies & Momos</p>
+    </div>
+
+    <input type="text" class="search-box" id="searchBox" placeholder="Search for items...">
+
+    <div class="category">
+        <div class="category-header">FRANKIE</div>
+        <div class="menu-item"><span class="item-name">Veg Frankie</span><span class="item-price">₹25</span></div>
+        <div class="menu-item"><span class="item-name">Schezwan Frankie</span><span class="item-price">₹30</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Frankie</span><span class="item-price">₹30</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Schezwan Frankie</span><span class="item-price">₹35</span></div>
+        <div class="menu-item"><span class="item-name">Cheese Frankie</span><span class="item-price">₹35</span></div>
+        <div class="menu-item"><span class="item-name">Paneer Frankie</span><span class="item-price">₹50</span></div>
+        <div class="menu-item"><span class="item-name">Cheese Paneer Frankie</span><span class="item-price">₹50</span></div>
+        <div class="menu-item"><span class="item-name">Mayonnaise Frankie</span><span class="item-price">₹35</span></div>
+        <div class="menu-item"><span class="item-name">Paneer Chilli Frankie</span><span class="item-price">₹40</span></div>
+        <div class="menu-item"><span class="item-name">Cocktail Frankie</span><span class="item-price">₹55</span></div>
+        <div class="menu-item"><span class="item-name">Schezwan Cheese Frankie</span><span class="item-price">₹85</span></div>
+        <div class="menu-item"><span class="item-name">Schezwan Paneer Frankie</span><span class="item-price">₹55</span></div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">MOMOS</div>
+        <div class="menu-item"><span class="item-name">Veg Momos</span><span class="item-price">₹40</span></div>
+        <div class="menu-item"><span class="item-name">Paneer Momos</span><span class="item-price">₹50</span></div>
+        <div class="menu-item"><span class="item-name">Chicken Momos</span><span class="item-price">₹60</span></div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">MAYONNAISE FRANKIE</div>
+        <div class="menu-item"><span class="item-name">Mayonnaise Paneer Frankie</span><span class="item-price">₹65</span></div>
+        <div class="menu-item"><span class="item-name">Mayonnaise Schezwan Frankie</span><span class="item-price">₹45</span></div>
+        <div class="menu-item"><span class="item-name">Mayonnaise Schezwan Cheese Frankie</span><span class="item-price">₹65</span></div>
+        <div class="menu-item"><span class="item-name">Mayonnaise Schezwan Paneer Frankie</span><span class="item-price">₹65</span></div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">NOODLES FRANKIE</div>
+        <div class="menu-item"><span class="item-name">Noodles Cheese Frankie</span><span class="item-price">₹75</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Paneer Frankie</span><span class="item-price">₹50</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Schezwan Cheese Frankie</span><span class="item-price">₹60</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Schezwan Paneer Frankie</span><span class="item-price">₹55</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Mayonnaise Frankie</span><span class="item-price">₹55</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Mayonnaise Cheese Frankie</span><span class="item-price">₹75</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Mayonnaise Paneer Frankie</span><span class="item-price">₹48</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Mayonnaise Cheese & Paneer Frankie</span><span class="item-price">₹65</span></div>
+        <div class="menu-item"><span class="item-name">Noodles Mayonnaise Paneer Schezwan</span><span class="item-price">₹65</span></div>
+    </div>
+
+    <div class="cart-section" onclick="alert('Cart feature coming soon!')">
+        🛒 Cart (0)
+    </div>
+
+    <script>
+        // Search functionality
+        document.getElementById('searchBox').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const menuItems = document.querySelectorAll('.menu-item');
+
+            menuItems.forEach(function(item) {
+                const itemName = item.querySelector('.item-name').textContent.toLowerCase();
+                if (itemName.includes(searchTerm)) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
